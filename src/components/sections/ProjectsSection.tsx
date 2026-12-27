@@ -18,6 +18,9 @@ export default function ProjectsSection() {
   const projects = getProjectsData(locale);
   const isId = locale === "id";
 
+  // Filter featured projects
+  const featuredProjects = projects.filter((project) => project.featured);
+
   return (
     <section
       id="projects"
@@ -42,7 +45,7 @@ export default function ProjectsSection() {
 
         {/* 3 Featured Projects Grid */}
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
-          {projects.map((project, index) => (
+          {featuredProjects.map((project, index) => (
             <BlurFade key={project.id} delay={0.15 * index} inView>
               <Card className="group flex h-full flex-col justify-between overflow-hidden rounded-2xl border border-zinc-200/80 bg-white shadow-xs transition-all duration-300 hover:border-zinc-300 hover:shadow-lg">
                 {/* Visual Header / Mockup Preview */}

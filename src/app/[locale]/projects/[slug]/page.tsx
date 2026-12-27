@@ -159,6 +159,9 @@ export default async function ProjectDetailPage({
   const otherProjects = getProjectsData(locale).filter((p) => p.slug !== slug);
   const cs = project.caseStudy;
 
+  // Filter other project to only include featured projects
+  const otherFeaturedProjects = otherProjects.filter((p) => p.featured);
+
   return (
     <div className="min-h-screen bg-white">
       <div className="mx-auto max-w-5xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
@@ -647,7 +650,7 @@ export default async function ProjectDetailPage({
             </div>
 
             <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
-              {otherProjects.map((other) => (
+              {otherFeaturedProjects.map((other) => (
                 <Card
                   key={other.id}
                   className="group flex flex-col justify-between rounded-2xl border border-zinc-200/80 bg-white p-6 shadow-xs transition-all hover:border-zinc-300 hover:shadow-md"
