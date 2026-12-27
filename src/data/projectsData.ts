@@ -1,9 +1,5 @@
 import type { ProjectItem } from "@/types/project";
 
-// TODO: Add 1 more project to the list and update the case study details accordingly.
-/**
- * Add PRD implementation projects from revou
- */
 export const projectsDataId: ProjectItem[] = [
   {
     id: "proj_trubrush",
@@ -266,7 +262,7 @@ export const projectsDataId: ProjectItem[] = [
     slug: "todos-app",
     title: "Todos Apps",
     category: "Frontend",
-    featured: true,
+    featured: false,
     summary:
       "Aplikasi task management interaktif dengan persistensi browser local storage.",
     description:
@@ -706,7 +702,7 @@ export const projectsDataEn: ProjectItem[] = [
     slug: "todos-app",
     title: "Todos Apps",
     category: "Frontend",
-    featured: true,
+    featured: false,
     summary:
       "Interactive task management web app with persistent browser local storage and reactive filtering.",
     description:
