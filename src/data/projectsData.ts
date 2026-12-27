@@ -1,5 +1,9 @@
 import type { ProjectItem } from "@/types/project";
 
+// TODO: Add 1 more project to the list and update the case study details accordingly.
+/**
+ * Add PRD implementation projects from revou
+ */
 export const projectsDataId: ProjectItem[] = [
   {
     id: "proj_trubrush",
@@ -338,6 +342,104 @@ export const projectsDataId: ProjectItem[] = [
       "Category & Status Filtering (Work, Personal, Today)",
       "Instant Task Creation, Editing & Completion Toggling",
       "Clean Dashboard Layout with Search Filter",
+    ],
+  },
+  {
+    id: "proj_werent",
+    slug: "werent",
+    title: "WeRent",
+    category: "Fullstack",
+    featured: true,
+    summary:
+      "Platform penyewaan fashion desainer berbasis PRD dengan fitur overall rating, halaman ulasan lengkap (cursor pagination), dan panduan ukuran.",
+    description:
+      "WeRent adalah platform web penyewaan fashion desainer untuk acara formal, pernikahan, dan momen spesial yang dibangun sebagai proyek Product Requirement Document (PRD) Implementation di bawah supervisi RevoU (Nov–Des 2026). Dibangun dengan Next.js 16, React 19, TypeScript, Tailwind CSS v4, dan TanStack Query v5 di frontend serta Node.js, Express.js 5, Prisma ORM, dan PostgreSQL (Neon DB) di backend. Sebagai Project Manager yang memimpin tim 8 orang selama dua minggu, saya menunjuk Frontend & Backend Lead, menyusun sprint card di Trello, memimpin rapat dua kali seminggu, dan menyelesaikan dua user story utama: overall rating section serta full review page.",
+    thumbnail: "/projects/werent.png",
+    gallery: [
+      "/projects/werent/1.png",
+      "/projects/werent/2.png",
+      "/projects/werent/3.png",
+      "/projects/werent/4.png",
+    ],
+    techStack: [
+      "TypeScript",
+      "Next.js 16",
+      "React 19",
+      "Tailwind CSS v4",
+      "TanStack Query v5",
+      "Lucide React",
+      "Node.js",
+      "Express.js 5",
+      "Prisma ORM",
+      "PostgreSQL",
+      "Trello",
+    ],
+    liveUrl: "https://fe-team-2-wrent.vercel.app/",
+    githubUrl: "https://github.com/Diba15/fe-team-2_wrent",
+    docsUrl: "https://documenter.getpostman.com/view/53144852/2sBYPy3XHB",
+    caseStudy: {
+      overview:
+        "WeRent adalah platform web penyewaan fashion desainer yang dikembangkan dalam proyek <hl>Product Requirement Document (PRD) Implementation</hl> di bawah supervisi RevoU.",
+      problemStatement:
+        "Pengembangan produk lintas tim dalam tenggat singkat rentan mengalami <u>ketidakselarasan dengan spesifikasi PRD dan inkonsistensi API</u>. Dari sisi pengguna, penyewa busana desainer membutuhkan <u>transparansi rating keseluruhan, ulasan penyewa sebelumnya, serta panduan ukuran</u> sebelum menyewa.",
+      objectives: [
+        "Menerjemahkan pedoman PRD menjadi fitur web yang terukur dan selaras dengan kebutuhan bisnis serta pengguna.",
+        "Mengelola eksekusi sprint tim lintas fungsi (8 orang) dalam timeline ketat selama dua minggu.",
+        "Menyelesaikan dan mendemonstrasikan dua user story utama: overall rating section dan full review page lengkap dengan backend API-nya.",
+      ],
+      solution:
+        "Menjalankan peran <hl>Project Manager dengan pembagian Frontend Lead dan Backend Lead</hl>, mengelola sprint card di <u>Trello</u> dengan rapat rutin <u>dua kali seminggu</u>, serta mengintegrasikan frontend Next.js 16 + TanStack Query v5 dengan backend layered architecture (`route` → `controller` → `service`) berbasis Express.js 5, Prisma ORM, dan PostgreSQL.",
+      outcomes: [
+        "Membangun halaman koleksi produk dengan filter semua koleksi, paling banyak diulas (most-reviewed), dan koleksi terbaru (new arrivals).",
+        "Mengimplementasikan halaman detail produk lengkap dengan info desainer, detail kain & fit, panduan ukuran, serta bagian overall rating & pratinjau ulasan.",
+        "Menyelesaikan halaman full review khusus yang terhubung ke REST API Express.js + Prisma dengan cursor pagination dan fitur tambah ulasan.",
+        "Menyusun dokumentasi API interaktif di Postman serta standar response JSON seragam dan global error handler di backend.",
+      ],
+      keyAchievements: [
+        "<u>Memimpin tim 8 orang</u> (3 Frontend, 4 Backend, dan PM) menyelesaikan target tepat waktu dalam sprint 2 minggu.",
+        "<u>100% delivery pada 2 user story utama</u> (overall rating section & full review page) sesuai pedoman PRD RevoU.",
+        "Arsitektur backend modular (`route` → `controller` → `service`) dengan dokumentasi Postman dan deployment live di Vercel.",
+      ],
+      impact:
+        "Menghadirkan pengalaman rating dan ulasan yang <hl>meningkatkan kepercayaan penyewa fashion desainer</hl>, sekaligus membuktikan kemampuan manajemen proyek, kolaborasi lintas fungsi, dan eksekusi berbasis PRD.",
+      stackGroups: [
+        {
+          category: "Frontend",
+          items: [
+            "Next.js 16",
+            "React 19",
+            "TypeScript",
+            "Tailwind CSS v4",
+            "TanStack Query v5",
+            "Lucide React",
+          ],
+        },
+        {
+          category: "Backend",
+          items: [
+            "Node.js",
+            "Express.js 5",
+            "Prisma ORM",
+            "PostgreSQL (Neon DB)",
+            "CORS & dotenv",
+          ],
+        },
+        {
+          category: "Tools & Management",
+          items: ["Trello", "Postman Docs", "ESLint", "Agile Sprint"],
+        },
+        {
+          category: "Deployment",
+          items: ["Vercel (Frontend)", "Neon DB (PostgreSQL)"],
+        },
+      ],
+    },
+    features: [
+      "Curated Fashion Rental Collection with Most-Reviewed & New Arrivals Filters",
+      "Product Detail Page with Designer Info, Fabric/Fit Guide & Overall Rating Section",
+      "Dedicated Full Review Page with Cursor Pagination & Review Submission API",
+      "Layered Express.js + Prisma + PostgreSQL Backend with Postman API Docs",
+      "Responsive Desktop & Mobile Layout Delivered by an 8-Person Team via Trello Sprints",
     ],
   },
 ];
@@ -680,6 +782,104 @@ export const projectsDataEn: ProjectItem[] = [
       "Category & Status Filtering (Work, Personal, Today)",
       "Instant Task Creation, Editing & Completion Toggling",
       "Clean Dashboard Layout with Search Filter",
+    ],
+  },
+  {
+    id: "proj_werent",
+    slug: "werent",
+    title: "WeRent",
+    category: "Fullstack",
+    featured: true,
+    summary:
+      "PRD-driven designer fashion rental platform featuring an overall rating section, cursor-paginated review page, and fit guide.",
+    description:
+      "WeRent is a designer fashion rental web platform for formal events, weddings, and special occasions built as a Product Requirement Document (PRD) Implementation project supervised by RevoU (Nov–Dec 2026). Powered by Next.js 16, React 19, TypeScript, Tailwind CSS v4, and TanStack Query v5 on the frontend, paired with Node.js, Express.js 5, Prisma ORM, and PostgreSQL (Neon DB) on the backend. Serving as Project Manager of an eight-person team over a two-week timeline, I appointed Frontend and Backend Leads, planned sprint cards in Trello, held bi-weekly syncs, and delivered two core user stories: the overall rating section and the full review page.",
+    thumbnail: "/projects/werent.png",
+    gallery: [
+      "/projects/werent/1.png",
+      "/projects/werent/2.png",
+      "/projects/werent/3.png",
+      "/projects/werent/4.png",
+    ],
+    techStack: [
+      "TypeScript",
+      "Next.js 16",
+      "React 19",
+      "Tailwind CSS v4",
+      "TanStack Query v5",
+      "Lucide React",
+      "Node.js",
+      "Express.js 5",
+      "Prisma ORM",
+      "PostgreSQL",
+      "Trello",
+    ],
+    liveUrl: "https://fe-team-2-wrent.vercel.app/",
+    githubUrl: "https://github.com/Diba15/fe-team-2_wrent",
+    docsUrl: "https://documenter.getpostman.com/view/53144852/2sBYPy3XHB",
+    caseStudy: {
+      overview:
+        "WeRent is a designer fashion rental web platform developed as a <hl>Product Requirement Document (PRD) Implementation</hl> project supervised by RevoU.",
+      problemStatement:
+        "Cross-functional development under tight deadlines often faces <u>PRD misalignment and inconsistent API contracts</u>. On the customer side, fashion renters need <u>transparent overall ratings, verified renter reviews, and clear size guides</u> before booking designer pieces.",
+      objectives: [
+        "Translate PRD guidelines into scalable, user-centered web features aligned with business and user needs.",
+        "Coordinate an eight-person cross-functional team across a strict two-week sprint timeline.",
+        "Deliver and demonstrate two core user stories: the overall rating section and the full review page end-to-end.",
+      ],
+      solution:
+        "Led delivery as <hl>Project Manager by appointing Frontend and Backend Leads</hl>, structuring sprint cards in <u>Trello</u> with <u>twice-weekly team syncs</u>, and pairing a Next.js 16 + TanStack Query v5 frontend with a layered Express.js 5 (`route` → `controller` → `service`), Prisma ORM, and PostgreSQL backend.",
+      outcomes: [
+        "Built the product collection view with filtering for all pieces, most-reviewed items, and new arrivals.",
+        "Delivered product detail pages featuring designer details, fabric & fit info, size guides, and the overall rating & review preview section.",
+        "Shipped a dedicated full review page backed by an Express.js + Prisma REST API supporting cursor pagination and new review submissions.",
+        "Published interactive Postman API documentation alongside standardized JSON response helpers and a global error handler.",
+      ],
+      keyAchievements: [
+        "<u>Led an 8-person team</u> (3 Frontend, 4 Backend, and PM) to deliver on schedule within a 2-week sprint.",
+        "<u>100% delivery of both target user stories</u> (overall rating section & full review page) per RevoU PRD guidelines.",
+        "Clean layered backend architecture (`route` → `controller` → `service`) with live Vercel deployment and Postman API docs.",
+      ],
+      impact:
+        "Delivered transparent rating and review flows that <hl>build renter confidence in designer fashion rentals</hl>, while demonstrating project leadership, cross-team collaboration, and PRD-driven engineering.",
+      stackGroups: [
+        {
+          category: "Frontend",
+          items: [
+            "Next.js 16",
+            "React 19",
+            "TypeScript",
+            "Tailwind CSS v4",
+            "TanStack Query v5",
+            "Lucide React",
+          ],
+        },
+        {
+          category: "Backend",
+          items: [
+            "Node.js",
+            "Express.js 5",
+            "Prisma ORM",
+            "PostgreSQL (Neon DB)",
+            "CORS & dotenv",
+          ],
+        },
+        {
+          category: "Tools & Management",
+          items: ["Trello", "Postman Docs", "ESLint", "Agile Sprint"],
+        },
+        {
+          category: "Deployment",
+          items: ["Vercel (Frontend)", "Neon DB (PostgreSQL)"],
+        },
+      ],
+    },
+    features: [
+      "Curated Fashion Rental Collection with Most-Reviewed & New Arrivals Filters",
+      "Product Detail Page with Designer Info, Fabric/Fit Guide & Overall Rating Section",
+      "Dedicated Full Review Page with Cursor Pagination & Review Submission API",
+      "Layered Express.js + Prisma + PostgreSQL Backend with Postman API Docs",
+      "Responsive Desktop & Mobile Layout Delivered by an 8-Person Team via Trello Sprints",
     ],
   },
 ];
